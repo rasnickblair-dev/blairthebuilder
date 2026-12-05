@@ -1,130 +1,72 @@
+import { facts, profile } from "../content"
+
 export default function Hero() {
   return (
-    <section
-      id="hero"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
-      style={{ backgroundColor: '#0a1628' }}
-    >
-      {/* Grid background */}
-      <div
-        className="absolute inset-0"
-        style={{
-          backgroundImage:
-            'linear-gradient(rgba(0,102,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(0,102,255,0.04) 1px, transparent 1px)',
-          backgroundSize: '60px 60px',
-        }}
-      />
-
-      {/* Radial glow */}
-      <div
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] rounded-full"
-        style={{
-          background: 'radial-gradient(ellipse at center, rgba(0,102,255,0.12) 0%, transparent 70%)',
-        }}
-      />
-
-      {/* Connected-vehicle abstract motif: node dots */}
-      <svg
-        className="absolute inset-0 w-full h-full opacity-10 pointer-events-none"
-        viewBox="0 0 1200 700"
-        preserveAspectRatio="xMidYMid slice"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <g stroke="#0066FF" strokeWidth="1" fill="none">
-          <line x1="100" y1="150" x2="300" y2="300" />
-          <line x1="300" y1="300" x2="550" y2="200" />
-          <line x1="550" y1="200" x2="750" y2="350" />
-          <line x1="750" y1="350" x2="1000" y2="250" />
-          <line x1="1000" y1="250" x2="1150" y2="400" />
-          <line x1="300" y1="300" x2="450" y2="500" />
-          <line x1="450" y1="500" x2="700" y2="550" />
-          <line x1="700" y1="550" x2="950" y2="480" />
-          <line x1="950" y1="480" x2="1000" y2="250" />
-        </g>
-        <g fill="#0066FF">
-          <circle cx="100" cy="150" r="3" />
-          <circle cx="300" cy="300" r="4" />
-          <circle cx="550" cy="200" r="3" />
-          <circle cx="750" cy="350" r="5" />
-          <circle cx="1000" cy="250" r="3" />
-          <circle cx="1150" cy="400" r="3" />
-          <circle cx="450" cy="500" r="4" />
-          <circle cx="700" cy="550" r="3" />
-          <circle cx="950" cy="480" r="4" />
-        </g>
-      </svg>
-
-      {/* Content */}
-      <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
-        <div
-          className="inline-flex items-center gap-2 text-xs font-medium px-3 py-1.5 rounded-full mb-8"
-          style={{ backgroundColor: 'rgba(0,102,255,0.15)', color: '#3385ff', border: '1px solid rgba(0,102,255,0.3)' }}
-        >
-          <span
-            className="w-1.5 h-1.5 rounded-full animate-pulse"
-            style={{ backgroundColor: '#0066FF' }}
-          />
-          Open to strategic partnership conversations
+    <section id="top" className="pb-6 pt-10 md:pb-8 md:pt-16">
+      <div className="rise mx-auto w-full max-w-[68rem] px-5 sm:px-8">
+        <div className="grid items-start lg:grid-cols-[minmax(0,1fr)_minmax(260px,400px)] lg:items-end lg:gap-x-16">
+          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-brass lg:col-start-1">
+            {profile.company}
+            <span className="text-faint"> · </span>
+            {profile.location}
+          </p>
+          <h1 className="mt-5 text-[2.75rem] leading-[0.95] font-medium tracking-[-0.045em] text-ink sm:text-6xl lg:col-start-1 lg:text-[4.5rem]">
+            {profile.name}
+          </h1>
+          <p className="mt-5 max-w-md text-base leading-snug text-muted sm:text-lg lg:col-start-1">
+            {profile.title}
+          </p>
+          <figure className="my-8 w-full max-w-[240px] sm:max-w-[300px] lg:col-start-2 lg:row-span-6 lg:row-start-1 lg:my-0 lg:max-w-none lg:justify-self-end">
+            <div className="border border-line bg-panel p-2 sm:p-3">
+              <img
+                src="/blair-rasnick.jpg"
+                alt="Blair Rasnick"
+                width={1000}
+                height={1000}
+                fetchPriority="high"
+                decoding="async"
+                className="aspect-square w-full object-cover"
+              />
+            </div>
+          </figure>
+          <p className="max-w-xl font-serif text-[1.65rem] leading-[1.2] tracking-[-0.02em] text-ink italic sm:text-[2rem] lg:col-start-1 lg:mt-8 lg:text-[2.35rem] text-balance">
+            {profile.positioning}
+          </p>
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-[17px] lg:col-start-1">
+            I have been at Samsara for nine years. My work now is getting connected equipment onto the truck with the people who build it.
+          </p>
+          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm lg:col-start-1">
+            <a
+              href={`mailto:${profile.email}`}
+              className="text-ink underline decoration-transparent underline-offset-4 transition-colors hover:text-brass hover:decoration-brass"
+            >
+              {profile.email}
+            </a>
+            <a
+              href={profile.linkedin}
+              target="_blank"
+              rel="me noreferrer noopener"
+              className="text-ink underline decoration-transparent underline-offset-4 transition-colors hover:text-brass hover:decoration-brass"
+            >
+              LinkedIn
+            </a>
+          </div>
         </div>
 
-        <h1
-          className="text-5xl md:text-7xl font-bold tracking-tight mb-4"
-          style={{ color: '#ffffff', letterSpacing: '-0.03em' }}
-        >
-          Blair Rasnick
-        </h1>
-
-        <p
-          className="text-lg md:text-xl font-medium mb-6"
-          style={{ color: '#3385ff' }}
-        >
-          Senior OEM Partnerships Manager · Samsara
-        </p>
-
-        <p
-          className="text-xl md:text-2xl max-w-2xl mx-auto leading-relaxed"
-          style={{ color: 'rgba(255,255,255,0.6)' }}
-        >
-          Connecting OEMs to the future of fleet intelligence —
-          <span style={{ color: 'rgba(255,255,255,0.9)' }}> embedded telematics, PDI programs, and safety at scale.</span>
-        </p>
-
-        <div className="flex flex-col sm:flex-row gap-4 justify-center mt-12">
-          <a
-            href="#partnerships"
-            className="px-8 py-3.5 rounded-full font-semibold text-sm transition-all duration-200 hover:opacity-90 hover:scale-105"
-            style={{ backgroundColor: '#0066FF', color: '#fff' }}
-          >
-            View Partnerships
-          </a>
-          <a
-            href="#contact"
-            className="px-8 py-3.5 rounded-full font-semibold text-sm transition-all duration-200"
-            style={{
-              backgroundColor: 'transparent',
-              color: '#ffffff',
-              border: '1px solid rgba(255,255,255,0.2)',
-            }}
-            onMouseEnter={(e) => {
-              (e.currentTarget as HTMLAnchorElement).style.borderColor = 'rgba(255,255,255,0.5)';
-            }}
-            onMouseLeave={(e) => {
-              (e.currentTarget as HTMLAnchorElement).style.borderColor = 'rgba(255,255,255,0.2)';
-            }}
-          >
-            Get in Touch
-          </a>
-        </div>
-      </div>
-
-      {/* Scroll indicator */}
-      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
-        <span className="text-xs" style={{ color: 'rgba(255,255,255,0.3)' }}>Scroll</span>
-        <div
-          className="w-px h-8"
-          style={{ background: 'linear-gradient(to bottom, rgba(0,102,255,0.6), transparent)' }}
-        />
+        <dl className="mt-14 grid border-y border-line sm:mt-16 sm:grid-cols-3">
+          {facts.map((fact, index) => (
+            <div
+              key={fact.value}
+              className={`py-6 sm:px-6 sm:py-7 ${
+                index > 0 ? "border-t border-line sm:border-t-0 sm:border-l" : "sm:pl-0"
+              } ${index === facts.length - 1 ? "sm:pr-0" : ""}`}
+            >
+              <dt className="text-2xl tracking-[-0.03em] text-ink">{fact.value}</dt>
+              <dd className="mt-2 text-sm text-muted">{fact.detail}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
-  );
+  )
 }

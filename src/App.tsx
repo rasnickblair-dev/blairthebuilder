@@ -1,26 +1,28 @@
-import './index.css'
-import Nav from './components/Nav'
-import Hero from './components/Hero'
-import About from './components/About'
-import Partnerships from './components/Partnerships'
-import FeaturedWork from './components/FeaturedWork'
-import Experience from './components/Experience'
-import Contact from './components/Contact'
+import About from "./components/About"
+import Contact from "./components/Contact"
+import Experience from "./components/Experience"
+import Footer from "./components/Footer"
+import Hero from "./components/Hero"
+import Nav from "./components/Nav"
+import Notes from "./components/Notes"
+import Work from "./components/Work"
 
-function App() {
+export default function App() {
   return (
     <>
+      <a className="skip-link" href="#content">
+        Skip to content
+      </a>
       <Nav />
-      <main>
+      <main id="content">
         <Hero />
         <About />
-        <Partnerships />
-        <FeaturedWork />
+        <Work />
         <Experience />
+        <Notes />
         <Contact />
       </main>
+      <Footer />
     </>
   )
 }
-
-export default App
