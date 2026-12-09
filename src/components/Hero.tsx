@@ -21,8 +21,8 @@ export default function Hero() {
               <img
                 src="/blair-rasnick.jpg"
                 alt="Blair Rasnick"
-                width={1000}
-                height={1000}
+                width={1752}
+                height={2336}
                 fetchPriority="high"
                 decoding="async"
                 className="aspect-square w-full object-cover"
