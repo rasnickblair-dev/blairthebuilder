@@ -107,15 +107,6 @@ body::after {
     transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.tweet-slot {
-  width: 100%;
-  max-width: 520px;
-}
-
-.tweet-slot iframe {
-  max-width: 100% !important;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
