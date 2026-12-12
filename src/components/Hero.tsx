@@ -13,6 +13,9 @@ export default function Hero() {
           <h1 className="mt-5 text-[2.75rem] leading-[0.95] font-medium tracking-[-0.045em] text-ink sm:text-6xl lg:col-start-1 lg:text-[4.5rem]">
             {profile.name}
           </h1>
+          <p className="mt-6 max-w-xl text-balance font-serif text-[1.65rem] leading-[1.2] tracking-[-0.02em] text-ink italic sm:text-[2rem] lg:col-start-1 lg:mt-8 lg:text-[2.35rem]">
+            {profile.positioning}
+          </p>
           <p className="mt-5 max-w-md text-base leading-snug text-muted sm:text-lg lg:col-start-1">
             {profile.title}
           </p>
@@ -29,10 +32,7 @@ export default function Hero() {
               />
             </div>
           </figure>
-          <p className="max-w-xl font-serif text-[1.65rem] leading-[1.2] tracking-[-0.02em] text-ink italic sm:text-[2rem] lg:col-start-1 lg:mt-8 lg:text-[2.35rem] text-balance">
-            {profile.positioning}
-          </p>
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-[17px] lg:col-start-1">
+          <p className="max-w-xl text-base leading-relaxed text-muted sm:text-[17px] lg:col-start-1 lg:mt-6">
             I have been at Samsara for nine years. My work now is getting connected equipment onto the truck with the people who build it.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm lg:col-start-1">
