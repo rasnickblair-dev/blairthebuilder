@@ -24,11 +24,11 @@ export default function Hero() {
               <img
                 src="/blair-rasnick.jpg"
                 alt="Blair Rasnick"
-                width={1752}
-                height={2336}
+                width={1024}
+                height={1024}
                 fetchPriority="high"
                 decoding="async"
-                className="aspect-square w-full object-cover"
+                className="aspect-square w-full object-cover object-center"
               />
             </div>
           </figure>
