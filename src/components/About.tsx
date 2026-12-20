@@ -3,7 +3,7 @@ import Section from "./Section"
 
 export default function About() {
   return (
-    <Section id="about" index="01" title="About">
+    <Section id="about" index="02" title="About">
       <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="max-w-xl space-y-5 text-[17px] leading-relaxed text-ink lg:col-span-7">
           {about.map((paragraph) => (

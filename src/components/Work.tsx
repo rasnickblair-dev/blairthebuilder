@@ -3,7 +3,7 @@ import Section from "./Section"
 
 export default function Work() {
   return (
-    <Section id="work" index="02" title="What I do" dek={workIntro}>
+    <Section id="work" index="03" title="What I do" dek={workIntro}>
       <ol className="border-t border-line">
         {work.map((item) => (
           <li

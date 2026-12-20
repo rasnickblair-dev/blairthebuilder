@@ -40,7 +40,7 @@ export default function Nav() {
           {profile.name}
         </a>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Page">
+        <nav className="hidden items-center gap-5 whitespace-nowrap md:flex xl:gap-7" aria-label="Page">
           {nav.map((item) => (
             <a
               key={item.href}

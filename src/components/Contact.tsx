@@ -26,7 +26,7 @@ const links = [
 
 export default function Contact() {
   return (
-    <Section id="contact" index="05" title="Contact" dek="Email or LinkedIn. I read both.">
+    <Section id="contact" index="06" title="Contact" dek="Email or LinkedIn. I read both.">
       <div className="max-w-3xl border-b border-line">
         {links.map((link) => (
           <a
